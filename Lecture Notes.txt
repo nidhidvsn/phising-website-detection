@@ -1,0 +1,63 @@
+ML Project: WEB THREAT DETECTION SYSTEM FOR PHISHING ATTACK(Phishing website detection platform)
+
+1. EDA: Exploratory Data Analysis
+
+2. Data ingestion includes: 
+Parse the data
+Clean the data 
+Store the data
+It is a part of every pipeline, be it ML/DL/RAG pipleine.
+
+Data parsing is one of the biggest challenge in GenAI pipeline (to be fed to the LLM).
+In which format to store the data after parsing, so that LLM understands it easily(like .md format and not .docx).
+
+ML vs AI PIPELINE:
+
+5 stages of ML pipeline:
+1. Data ingestion (SOURCE -> DESTINATION)
+		Includes Data Cleaning
+		Data parsing (means to fetch the data from specific document)
+		Data wrangling
+		ETL etc.
+2. Analysis of data (EDA)
+3. Feature Engg ->columns transforming
+4. Training the ML model
+5. Evaluation
+
+Data of two type: 
+1. Structured data: 
+	Tabular: Numerical value/ Categorical value (.csv, .xlsx)
+Just a way of arranging the data [in which document we are arranging the data like document, docx, PDF, PPT etc]
+2. Unstructured data: 
+	Video, audio, image, text [Type of data: multimodal]
+
+
+
+5 stages of GenAI pipeline:
+1. Data ingestion (SOURCE -> DESTINATION)
+		Includes Data Cleaning
+		Data parsing (means to fetch the data from specific document)
+		Data wrangling
+		ETL etc.
+		
+2. Analysis of data (OPTIONAL)
+
+3. Data Preprocessing
+Feature Engineering ->columns transforming (NOT NEEDED here)
+
+4. Model usage:
+Training from scratch, or
+Finetuning the foundation model, or
+Using already trained model via APIs
+
+5. Evaluation
+
+
+
+
+
+
+
+
+
+
