@@ -23,6 +23,7 @@ ML vs AI PIPELINE:
 3. Feature Engg ->columns transforming
 4. Training the ML model
 5. Evaluation
+6. Prediction/ Inferencing
 
 Data of two type: 
 1. Structured data: 
