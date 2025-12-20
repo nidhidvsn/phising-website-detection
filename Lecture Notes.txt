@@ -54,11 +54,56 @@ Using already trained model via APIs
 5. Evaluation
 
 
+Two types of columns in dataset:
+1. INDEPENDENT FEATURE: Other features
+2. DEPENDENT FEATURE: OUTPUT feature
+
+Supervised learning bcoz we have target.
+
+This one is classification problem.
+Two types:
+a. Binary classification (only 2 classes)
+b. Multi-class classification
+
+Hence, Phishing website detection is a Binary Classification Problem.
+We trained two models: 
+1. XGBoost
+2. ANN
 
 
 
+20/12/2025:
+
+GenAI Interview Questions and Answers
+https://docs.google.com/document/d/10EAGaJCKHrJsr5sYAb1gPVDSJzy3UYTM/edit?rtpof=true&sd=true&tab=t.0
+
+Learn about these topics (V.IMP)
+Multiple Deployment ways (Lmabda mostly for Event-based architecture)
+
+[Step function | Event bridge => Read more about it]
+
+1. Lambda -> Serverless
+2. API Gateway + Lambda -> Serverless architecture: For REST APIs
+3. ALB + NLB + Lambda -> Serverless architecture: For routing APIs
+
+4. ECS - 4.1) EC2   ---> Both deployed in containers
+		- 4.2) FARGATE--->	
+	Used for heavy apps + prod grade
+5. EKS or EKS + Fargate  : deployed in containers
+	Used for heavy apps + prod grade
+
+6. App Runner
+7. Elastic Beanstalk
+8. Sagemaker : Mostly for ML and DL apps; for Training
+9. S3/EC2/CloudFront/ CloudFormation/   Github Action or Jenkins (For building CI/CD)/
+ AWS IAM Role/ Policies/ User
+
+10. DynamoDB/ RDS/ AWS OpenSearch/ AWS REDIS
+11. AWS Bedrock/ AgentCore  for AI based
+
+RAG:
+1. Data ingestion : S3 + trigger + Stepfunction + Lambda + AWS OpenSearch (to build pipeline)
+2. Retrieval and General : ECS + FARGATE
 
 
-
-
-
+AWS ROLES (creating custom roles) are very imp in all pipelines
